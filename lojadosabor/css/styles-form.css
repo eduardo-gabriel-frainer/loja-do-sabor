@@ -1,0 +1,18 @@
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+}
+
+.sub-titulo{
+    margin: 20px;
+}
+#botao, button {
+    display: block;
+    margin-top: 20px;
+}

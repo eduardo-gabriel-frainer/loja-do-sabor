@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja do Sabor</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/styles-form.css">
+</head>
+
+<body>
+
+    <header>
+
+        <img src="img/mansao.png" alt="">
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Drinks</a>
+            <a href="#">Sobre</a>
+            <a href="sejadistribuidor.html">Seja um distribuidor</a>
+        </nav>
+
+        <p>A sua loja sabor online</p>
+    </header>
+
+    <main>
+
+        <section>
+
+            <form action="sejadistribuidor.html" method="get">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" name="nome" id="nome" placeholder="Coloque aqui o seu nome completo" required>
+                </div>
+
+
+                <div class="campo"> 
+                    <label for="razaosocial">Razão social</label>
+                    <input type="text" name="razaosocial" id="razaosocial">    
+                </div>
+
+                <div class="campo">
+                    <label for="cnpj">CNPJ</label>
+                    <input type="text" name="cnpj" id="cnpj">
+                </div>
+
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" name="telefone" id="telefone">
+                </div>
+
+
+                <div class="campo">
+                    <label for="historico">Histórico comercial</label>
+                    <textarea name="historico" id="historico"></textarea>
+                </div>
+
+
+                <div class="sub-titulo">
+                    <label for="marcas">Marcas que eu já trabalho</label>
+                </div>
+
+                <input type="checkbox" name="marcas[]" value="baly" id="baly">
+                <label for="baly">Baly</label>
+
+                <input type="checkbox" name="marcas[]" value="monster" id="monster">
+                <label for="monster">Monster</label>
+
+                <input type="checkbox" name="marcas[]" value="redbull" id="redbull">
+                <label for="redbull">Redbull</label>
+
+                <input type="checkbox" name="marcas[]" value="pichau" id="pichau">
+                <label for="pichau">Pichau</label>
+
+
+                <div class="sub-titulo">
+                    <label for="tipodistribuidor">Tipo de distribuidor</label>
+                </div>
+
+                <input type="radio" name="tipodistribuidor" id="online" value="online">
+                <label for="online">Online</label>
+
+                <input type="radio" name="tipodistribuidor" id="fisico" value="fisico">
+                <label for="fisico">Físico</label>
+
+                <input type="radio" name="tipodistribuidor" id="ambos" value="ambos">
+                <label for="ambos">Ambos</label>
+
+                <button>Solicitar</button>
+
+            </form>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright Bebidas Mansão Maromba - 08391256000189 - 2026. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+
+<script src="scripts.js"></script>
+
+</html>
